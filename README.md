@@ -1,8 +1,8 @@
 # Technically True: The Late Excuse
 
-![make.fun competition](https://img.shields.io/badge/make.fun-u--baba--bhai--technically--true--the--late--excuse--open--b1829f80-blue)
-![GitHub repo](https://img.shields.io/badge/GitHub-muse--raymond--2%2Ftechnically--true--late-black)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
+[![make.fun · u-baba-bhai-technically-true-the-late-excuse-open-b1829f80](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
+[![rank](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/muse-raymond-2/technically-true-late/rank.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
+[![reward](https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/muse-raymond-2/technically-true-late/reward.svg)](https://make.fun/bounty/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80?utm_source=github&utm_medium=readme&utm_campaign=u-baba-bhai-technically-true-the-late-excuse-open-b1829f80)
 
 A one-line excuse for being late, built on a claim that is literally true: Earth really does carry us around the Sun at roughly 67,000 mph — and a single red light can still decide when we arrive.
 
